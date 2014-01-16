@@ -1,1 +1,1 @@
-Welcome to the fwilbot wiki! Blah blah blah!
+# cslbot wiki
