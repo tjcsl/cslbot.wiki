@@ -62,6 +62,7 @@
 | !meme       | Gets a random meme.
 | !microwave  | Microwaves something.
 | !mission    | Announces the mission.
+| !mode       | Sets a mode.
 | !morse      | Converts text to morse code.
 | !movie      | Gets a random movie.
 | !msg        | Sends a message to a channel.
