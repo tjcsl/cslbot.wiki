@@ -1,3 +1,4 @@
+# WARNING: Outdated
 | Command     | Doc          
 | ----------- |-------------|
 | !8ball      | Asks the Magic 8-Ball a question.
